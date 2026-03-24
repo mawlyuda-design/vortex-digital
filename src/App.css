@@ -1,0 +1,141 @@
+/* Google Fonts - Syne (Modern Ajans Fontu) */
+@import url('https://fonts.googleapis.com/css2?family=Syne:wght@400;700;800&family=Inter:wght@300;400;600&display=swap');
+
+:root {
+  --accent: #FF4D00; /* Enerjik Turuncu */
+  --dark: #0F0F0F;   /* Derin Siyah */
+  --gray: #1E1E1E;
+  --light: #FFFFFF;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: var(--dark);
+  color: var(--light);
+  overflow-x: hidden;
+}
+
+h1, h2, h3 {
+  font-family: 'Syne', sans-serif;
+  text-transform: uppercase;
+}
+
+/* Navbar */
+.nav-agency {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 2rem 5%;
+  position: absolute;
+  width: 100%;
+  z-index: 10;
+}
+
+.logo-vortex {
+  font-size: 1.8rem;
+  font-weight: 800;
+  letter-spacing: -2px;
+}
+
+.logo-vortex span {
+  color: var(--accent);
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  margin-left: 2.5rem;
+  font-weight: 600;
+  font-size: 0.9rem;
+  letter-spacing: 1px;
+}
+
+/* Hero Section */
+.hero-agency {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  background: radial-gradient(circle at center, #252525 0%, #0F0F0F 100%);
+  padding: 0 10%;
+}
+
+.hero-agency h1 {
+  font-size: clamp(3rem, 10vw, 8rem);
+  line-height: 0.9;
+  margin-bottom: 2rem;
+  font-weight: 800;
+}
+
+.outline-text {
+  color: transparent;
+  -webkit-text-stroke: 1px var(--light);
+}
+
+.hero-sub {
+  font-size: 1.2rem;
+  color: #888;
+  max-width: 600px;
+  margin-bottom: 3rem;
+}
+
+.cta-vortex {
+  background: var(--accent);
+  color: white;
+  padding: 1.2rem 3rem;
+  border: none;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.4s;
+  clip-path: polygon(10% 0, 100% 0, 90% 100%, 0% 100%);
+}
+
+.cta-vortex:hover {
+  transform: scale(1.05);
+  background: white;
+  color: var(--dark);
+}
+
+/* Services Grid */
+.services-section {
+  padding: 10rem 10%;
+  background-color: var(--dark);
+}
+
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+}
+
+.service-item {
+  border-top: 1px solid #333;
+  padding-top: 2rem;
+  transition: 0.4s;
+}
+
+.service-item:hover {
+  border-top-color: var(--accent);
+}
+
+.service-item h3 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+
+.service-item p {
+  color: #888;
+}
+
+@media (max-width: 768px) {
+  .nav-links { display: none; }
+  .hero-agency h1 { font-size: 4rem; }
+}
