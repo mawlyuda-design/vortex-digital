@@ -2,44 +2,51 @@ import React from 'react';
 import './App.css';
 
 function App() {
+  
+  // Buton Tıklama Fonksiyonu
+  const handleAction = (task) => {
+    alert(`🚀 ${task} süreci başlatıldı! Ekibimiz sizinle iletişime geçecek.`);
+  };
+
   return (
-    <div className="vortex-app">
-      {/* Navigasyon */}
-      <nav className="nav-agency">
-        <div className="logo-vortex">VORTEX<span>.</span></div>
+    <div className="container">
+      <div className="blob" style={{top: '-10%', left: '-10%'}}></div>
+      <div className="blob" style={{bottom: '-10%', right: '-10%'}}></div>
+
+      <nav>
+        <div className="logo">VORTEX<span>.</span>STUDIO</div>
         <div className="nav-links">
-          <a href="#work">İŞLERİMİZ</a>
-          <a href="#services">HİZMETLER</a>
-          <a href="#contact">BİZE ULAŞIN</a>
+          <button className="btn-main" style={{padding: '10px 20px'}} onClick={() => handleAction('Ücretsiz Danışmanlık')}>Bize Yazın</button>
         </div>
       </nav>
 
-      {/* Hero Section */}
-      <header className="hero-agency">
-        <h1>GELECEĞİ <br /> <span className="outline-text">TASARLA.</span></h1>
-        <p className="hero-sub">
-          Vortex Digital, markanızı dijital dünyanın zirvesine taşıyan yaratıcı bir reklam ve tasarım ajansıdır.
-        </p>
-        <button className="cta-vortex">PROJE BAŞLAT</button>
+      <header className="hero">
+        <h1>SINIRLARI <br /> ZORLAYIN.</h1>
+        <p>Yüksek performanslı dijital çözümler ve ödüllü tasarımlarla markanızı geleceğe taşıyoruz.</p>
+        <button className="btn-main" onClick={() => handleAction('Proje Analizi')}>PROJE BAŞLAT</button>
       </header>
 
-      {/* Services Section */}
-      <section className="services-section" id="services">
-        <div className="services-grid">
-          <div className="service-item">
-            <h3>BRANDING</h3>
-            <p>Marka kimliğinizi 0'dan, akılda kalıcı ve etkileyici bir şekilde inşa ediyoruz.</p>
-          </div>
-          <div className="service-item">
-            <h3>DIGITAL ADS</h3>
-            <p>Hedef kitlenize en doğru kanallardan, en yaratıcı reklamlarla ulaşıyoruz.</p>
-          </div>
-          <div className="service-item">
-            <h3>UI/UX DESIGN</h3>
-            <p>Kullanıcıların aşık olacağı modern ve hızlı web arayüzleri tasarlıyoruz.</p>
-          </div>
+      <section className="services">
+        <div className="card">
+          <h3>Strateji</h3>
+          <p>Veriye dayalı pazarlama planları ile rakiplerinizin önüne geçin.</p>
+          <button onClick={() => handleAction('Strateji Planlama')} style={{marginTop: '20px', background: 'none', color: '#00ff88', border: 'none', cursor: 'pointer'}}>Detaylar →</button>
+        </div>
+        <div className="card">
+          <h3>Geliştirme</h3>
+          <p>En son teknolojilerle (React, Node.js) ultra hızlı web siteleri.</p>
+          <button onClick={() => handleAction('Yazılım Geliştirme')} style={{marginTop: '20px', background: 'none', color: '#00ff88', border: 'none', cursor: 'pointer'}}>Detaylar →</button>
+        </div>
+        <div className="card">
+          <h3>Tasarım</h3>
+          <p>Kullanıcı deneyimini (UX) odağa alan estetik ve modern arayüzler.</p>
+          <button onClick={() => handleAction('UI/UX Tasarımı')} style={{marginTop: '20px', background: 'none', color: '#00ff88', border: 'none', cursor: 'pointer'}}>Detaylar →</button>
         </div>
       </section>
+
+      <footer style={{textAlign: 'center', padding: '50px', color: '#444'}}>
+        © 2026 Vortex Studio. Tüm Hakları Saklıdır.
+      </footer>
     </div>
   );
 }
